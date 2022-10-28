@@ -1,7 +1,6 @@
-# Beginners Learning Guide
 1. Application Development Process
-* Waterfall method
-* Agile Deployment process 
+   1. Waterfall method
+   1. Agile Deployment process 
 1. Technologies and Terms
    1. Algorithms
    1. Datastructures
