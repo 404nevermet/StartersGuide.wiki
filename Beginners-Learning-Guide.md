@@ -1,4 +1,4 @@
-# Beginners guide1. 
+# Beginners Learning Guide
 1. Application Development Process
 * Waterfall method
 * Agile Deployment process 
