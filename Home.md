@@ -1,1 +1,2 @@
 1. [Beginner's Learning Guide](https://github.com/404nevermet/StartersGuide/wiki/Beginners-Learning-Guide)
+1. [DevOps learning guide](https://github.com/404nevermet/StartersGuide/wiki/DevOps-Learning-guide)
