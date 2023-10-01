@@ -3,7 +3,7 @@
 1. Git
    * Video
       * [Git for Beginners](https://www.youtube.com/watch?v=QKVarScQigI&list=PLUDwpEzHYYLuMNNTu0EdWBeBtXdRhj4Lv&pp=iAQB)
-      * [Git Masterclass](https://www.udemy.com/course/git-masterclass/learn/lecture/23867268#overview)
+      * [Master Git in 5 days](https://www.udemy.com/course/master-git-and-github-in-5-days-go-from-zero-to-hero/learn/lecture/34100182#overview)
 
 1. Linux
 1. Cloud Provider
