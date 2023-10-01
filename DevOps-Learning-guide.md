@@ -1,6 +1,3 @@
-1. Linux
-
-
 1. What is DevOps
 1. What is DevOps Lifecycle
    1. Conceptual
