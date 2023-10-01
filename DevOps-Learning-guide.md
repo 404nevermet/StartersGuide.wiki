@@ -32,14 +32,9 @@
 
 3. Complete Cources:
 
-   1. Docker 
-      * [Docker for the Absolute Beginner](https://www.udemy.com/course/learn-docker/learn/)
-   2. DevOps 
-      * [The Ultimate DevOps Bootcamp](https://www.udemy.com/course/the-complete-devops-bootcamp/learn/)
-   3. AWS Cloud
-      * [AWS for Beginners](https://www.udemy.com/course/amazon-aws-cloud-computing-course/learn/)
-   4. IAC 
-      * [Terraform for the Absolute Beginners](https://www.udemy.com/course/terraform-for-the-absolute-beginners/learn/)
-   5. Ansible
-      * [Ansible for the Absolute Beginner](https://www.udemy.com/course/learn-ansible/learn/)
+   1. Docker : [Docker for the Absolute Beginner](https://www.udemy.com/course/learn-docker/learn/)
+   2. DevOps : [The Ultimate DevOps Bootcamp](https://www.udemy.com/course/the-complete-devops-bootcamp/learn/)
+   3. AWS Cloud: [AWS for Beginners](https://www.udemy.com/course/amazon-aws-cloud-computing-course/learn/)
+   4. IAC : [Terraform for the Absolute Beginners](https://www.udemy.com/course/terraform-for-the-absolute-beginners/learn/)
+   5. Ansible : [Ansible for the Absolute Beginner](https://www.udemy.com/course/learn-ansible/learn/)
 
